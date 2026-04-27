@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GypsoLux — Ceiling & Gypsum Design</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="col.css">
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo" onclick="showPage('home')">GypsoLux</div>
+  <ul class="nav-links">
+    <li><a href="#" onclick="showPage('home')">Home</a></li>
+    <li><a href="#" onclick="showPage('gallery')">Gallery</a></li>
+    <li><a href="#" onclick="showPage('shop')">Shop</a></li>
+    <li><a href="#" onclick="showPage('delivery')">Delivery</a></li>
+    <li><a href="#" onclick="showPage('contact')">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:20px;">
+    <div class="nav-cart" onclick="toggleCart()">
+      🛒
+      <div class="cart-count" id="cartCount">0</div>
+    </div>
+    <button class="nav-cta" onclick="showPage('contact')">Get a Quote</button>
+  </div>
+</nav>
+
+<!-- ========== HOME PAGE ========== -->
+<div id="home" class="page active">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-pattern"></div>
+    <div class="hero-content">
+      <div class="hero-tag">Premium Gypsum Artisans</div>
+      <h1>Crafting <em>Elegant</em> Ceilings & Spaces</h1>
+      <p class="hero-desc">Bespoke ceiling roses, ornate cornices, and custom gypsum designs — delivered nationwide. Transform any space into a masterpiece.</p>
+      <div class="hero-actions">
+        <button class="btn-primary" onclick="showPage('shop')">Shop Designs</button>
+        <button class="btn-outline" onclick="showPage('gallery')">View Gallery</button>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><div class="stat-num">500+</div><div class="stat-label">Designs</div></div>
+      <div class="stat"><div class="stat-num">12+</div><div class="stat-label">Years</div></div>
+      <div class="stat"><div class="stat-num">2K+</div><div class="stat-label">Projects</div></div>
+    </div>
+  </div>
+
+  <!-- FEATURES -->
+  <section class="features">
+    <div class="section-tag">Why GypsoLux</div>
+    <h2 class="section-title" style="color:var(--white);">Unmatched Quality<br>& Craftsmanship</h2>
+    <div class="features-grid">
+      <div class="feature-card fade-in">
+        <div class="feature-icon">✦</div>
+        <h3>Custom Designs</h3>
+        <p>Every piece crafted to your specifications. Our artisans bring your vision to life with precision and artistry.</p>
+      </div>
+      <div class="feature-card fade-in">
+        <div class="feature-icon">🚚</div>
+        <h3>Nationwide Delivery</h3>
+        <p>Safe, insured delivery to every corner of the country. Specialist packaging for fragile gypsum pieces.</p>
+      </div>
+      <div class="feature-card fade-in">
+        <div class="feature-icon">⭐</div>
+        <h3>Expert Installation</h3>
+        <p>Our certified team can handle full installation or guide your contractors with detailed instructions.</p>
+      </div>
+      <div class="feature-card fade-in">
+        <div class="feature-icon">💬</div>
+        <h3>Design Consultation</h3>
+        <p>Free consultation service. Share your space photos and get personalised design recommendations.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY PREVIEW -->
+  <section style="background:var(--white);">
+    <div class="section-tag">Our Portfolio</div>
+    <h2 class="section-title">Inspiring <em style="font-style:italic;color:var(--gold);">Designs</em></h2>
+    <p class="section-sub">From classic European cornices to bold geometric ceiling features — we do it all.</p>
+    <div class="gallery-grid">
+      <div class="gallery-item" onclick="showPage('gallery')">
+        <img class="gallery-thumb" src="https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?w=600&q=80" alt="Grand Ceiling Rose" style="width:100%;height:100%;object-fit:cover;">
+        <div class="gallery-overlay"></div>
+        <div class="gallery-label">Grand Ceiling Rose</div>
+      </div>
+      <div class="gallery-item" onclick="showPage('gallery')">
+        <img class="gallery-thumb" src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=900&q=80" alt="Ornate Cornice" style="width:100%;height:100%;object-fit:cover;">
+        <div class="gallery-overlay"></div>
+        <div class="gallery-label">Ornate Cornice</div>
+      </div>
+      <div class="gallery-item" onclick="showPage('gallery')">
+        <img class="gallery-thumb" src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=900&q=80" alt="Geometric Panel" style="width:100%;height:100%;object-fit:cover;">
+        <div class="gallery-overlay"></div>
+        <div class="gallery-label">Geometric Panel</div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:40px;">
+      <button class="btn-primary" onclick="showPage('gallery')">View Full Gallery</button>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <div class="testimonials">
+    <div class="testimonials-title">What Our Clients Say</div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card fade-in">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"The ceiling rose in our living room is absolutely stunning. The craftsmanship is exceptional and delivery was faster than expected."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">AM</div>
+          <div><div class="author-name">Amina Mukasa</div><div class="author-loc">Kigali</div></div>
+        </div>
+      </div>
+      <div class="testimonial-card fade-in">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"Ordered cornice for our entire office building. Perfect quality, on-time delivery and the installation team was professional."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">JN</div>
+          <div><div class="author-name">Jean Nkurunziza</div><div class="author-loc">Butare</div></div>
+        </div>
+      </div>
+      <div class="testimonial-card fade-in">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"Custom gypsum panels for our hotel lobby. GypsoLux delivered beyond our expectations. Highly recommend for commercial projects."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">BU</div>
+          <div><div class="author-name">Brigitte Uwimana</div><div class="author-loc">Gisenyi</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- ========== GALLERY PAGE ========== -->
+<div id="gallery" class="page" style="background:var(--white);">
+  <section>
+    <div class="section-tag">Our Portfolio</div>
+    <h2 class="section-title">Design Gallery</h2>
+    <p class="section-sub">Explore our collection of ceiling roses, cornices, panels, and custom gypsum work.</p>
+    <div class="products-filter" style="margin-top:32px;">
+      <button class="filter-btn active" onclick="filterGallery('all',this)">All Work</button>
+      <button class="filter-btn" onclick="filterGallery('ceiling',this)">Ceiling Roses</button>
+      <button class="filter-btn" onclick="filterGallery('cornice',this)">Cornices</button>
+      <button class="filter-btn" onclick="filterGallery('panel',this)">Wall Panels</button>
+      <button class="filter-btn" onclick="filterGallery('custom',this)">Custom</button>
+    </div>
+    <div class="products-grid" id="galleryGrid">
+      <!-- rendered by JS -->
+    </div>
+  </section>
+</div>
+
+<!-- ========== SHOP PAGE ========== -->
+<div id="shop" class="page products-section">
+  <section style="padding-top:40px;">
+    <div class="section-tag">Online Store</div>
+    <h2 class="section-title">Shop Our Designs</h2>
+    <p class="section-sub">Purchase ready-made designs or order custom pieces. All products shipped nationwide.</p>
+    <div class="products-filter">
+      <button class="filter-btn active" onclick="filterProducts('all',this)">All Products</button>
+      <button class="filter-btn" onclick="filterProducts('ceiling',this)">Ceiling Roses</button>
+      <button class="filter-btn" onclick="filterProducts('cornice',this)">Cornices</button>
+      <button class="filter-btn" onclick="filterProducts('panel',this)">Wall Panels</button>
+      <button class="filter-btn" onclick="filterProducts('custom',this)">Custom</button>
+    </div>
+    <div class="products-grid" id="productsGrid">
+      <!-- rendered by JS -->
+    </div>
+  </section>
+</div>
+
+<!-- ========== DELIVERY PAGE ========== -->
+<div id="delivery" class="page">
+  <section class="delivery-section" style="padding:40px 48px 100px;">
+    <div class="section-tag">Shipping Info</div>
+    <h2 class="section-title" style="color:var(--white);">Nationwide Delivery</h2>
+    <p class="section-sub" style="color:rgba(245,240,232,0.6);">We deliver safely to every region of the country. Specialist packaging for all gypsum products.</p>
+    <div class="delivery-steps">
+      <div class="d-step"><div class="d-step-num">1</div><h4>Place Order</h4><p>Order online or via WhatsApp. Confirm measurements and design.</p></div>
+      <div class="d-step"><div class="d-step-num">2</div><h4>Production</h4><p>Your pieces are carefully crafted and quality checked in our workshop.</p></div>
+      <div class="d-step"><div class="d-step-num">3</div><h4>Safe Packing</h4><p>Each item wrapped and crated in specialist protective packaging.</p></div>
+      <div class="d-step"><div class="d-step-num">4</div><h4>Delivery</h4><p>Shipped via trusted partners. Tracking provided for every order.</p></div>
+      <div class="d-step"><div class="d-step-num">5</div><h4>Installed</h4><p>Receive, inspect, and install — or request our team to help.</p></div>
+    </div>
+    <div class="delivery-map">
+      <h3 style="font-family:'Cormorant Garamond',serif;font-size:28px;color:var(--white);margin-bottom:8px;">Delivery Zones & Rates</h3>
+      <p style="color:rgba(245,240,232,0.5);font-size:14px;margin-bottom:0;">Prices based on standard order size. Large commercial orders quoted separately.</p>
+      <div class="zones-grid">
+        <div class="zone-card"><div class="zone-name">Kigali City</div><div class="zone-time">⏱ 1–2 days</div><div class="zone-price">Free on orders over 50,000 RWF</div></div>
+        <div class="zone-card"><div class="zone-name">Northern Province</div><div class="zone-time">⏱ 2–3 days</div><div class="zone-price">From 8,000 RWF</div></div>
+        <div class="zone-card"><div class="zone-name">Southern Province</div><div class="zone-time">⏱ 2–4 days</div><div class="zone-price">From 10,000 RWF</div></div>
+        <div class="zone-card"><div class="zone-name">Eastern Province</div><div class="zone-time">⏱ 2–3 days</div><div class="zone-price">From 9,000 RWF</div></div>
+        <div class="zone-card"><div class="zone-name">Western Province</div><div class="zone-time">⏱ 3–5 days</div><div class="zone-price">From 12,000 RWF</div></div>
+        <div class="zone-card"><div class="zone-name">Remote Areas</div><div class="zone-time">⏱ 4–7 days</div><div class="zone-price">Custom quote required</div></div>
+      </div>
+    </div>
+    <div style="margin-top:40px;background:var(--dark3);border-radius:8px;padding:32px;border:1px solid rgba(201,169,110,0.2);">
+      <h3 style="font-family:'Cormorant Garamond',serif;font-size:24px;color:var(--white);margin-bottom:16px;">Packaging & Care</h3>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;">
+        <div style="color:rgba(245,240,232,0.65);font-size:14px;line-height:1.7;"><strong style="color:var(--gold);display:block;margin-bottom:6px;">Fragile Handling</strong>All gypsum products packed with foam inserts and wooden crating.</div>
+        <div style="color:rgba(245,240,232,0.65);font-size:14px;line-height:1.7;"><strong style="color:var(--gold);display:block;margin-bottom:6px;">Insurance</strong>All orders over 100,000 RWF are automatically insured during transit.</div>
+        <div style="color:rgba(245,240,232,0.65);font-size:14px;line-height:1.7;"><strong style="color:var(--gold);display:block;margin-bottom:6px;">Live Tracking</strong>Receive SMS and WhatsApp updates throughout delivery.</div>
+        <div style="color:rgba(245,240,232,0.65);font-size:14px;line-height:1.7;"><strong style="color:var(--gold);display:block;margin-bottom:6px;">Returns</strong>Damaged items replaced at no cost. Report within 48 hours of receipt.</div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ========== CONTACT PAGE ========== -->
+<div id="contact" class="page contact-section">
+  <section style="padding-top:40px;">
+    <div class="section-tag">Get In Touch</div>
+    <h2 class="section-title">Let's Create Your<br>Perfect Space</h2>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3>Request a quote or<br>book a consultation</h3>
+        <p style="color:var(--muted);font-size:15px;line-height:1.7;margin-bottom:32px;">Whether you're redesigning one room or an entire building, our team is ready to help you choose the perfect designs. All consultations are free.</p>
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div class="contact-item-text"><strong>Showroom & Workshop</strong>KG 123 St, Kicukiro, Kigali, Rwanda</div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div class="contact-item-text"><strong>Phone / WhatsApp</strong>+250 788 123 456</div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">✉️</div>
+          <div class="contact-item-text"><strong>Email</strong>info@gypsolux.rw</div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">🕐</div>
+          <div class="contact-item-text"><strong>Working Hours</strong>Mon – Sat: 8:00am – 6:00pm</div>
+        </div>
+        <div style="margin-top:32px;background:var(--white);border-radius:8px;padding:24px;border:1px solid var(--cream2);">
+          <h4 style="font-size:14px;font-weight:500;margin-bottom:12px;">Payment Methods</h4>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <span style="background:var(--cream);padding:6px 14px;border-radius:99px;font-size:12px;color:var(--text);">📱 Mobile Money</span>
+            <span style="background:var(--cream);padding:6px 14px;border-radius:99px;font-size:12px;color:var(--text);">💳 Bank Card</span>
+            <span style="background:var(--cream);padding:6px 14px;border-radius:99px;font-size:12px;color:var(--text);">💵 Cash</span>
+            <span style="background:var(--cream);padding:6px 14px;border-radius:99px;font-size:12px;color:var(--text);">🏦 Bank Transfer</span>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form">
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:400;margin-bottom:28px;">Send Us a Message</h3>
+        <div class="form-row">
+          <div class="form-group"><label>First Name</label><input type="text" placeholder="Jean"></div>
+          <div class="form-group"><label>Last Name</label><input type="text" placeholder="Mutabazi"></div>
+        </div>
+        <div class="form-group"><label>Email Address</label><input type="email" placeholder="jean@example.com"></div>
+        <div class="form-group"><label>Phone / WhatsApp</label><input type="tel" placeholder="+250 ..."></div>
+        <div class="form-group">
+          <label>Project Type</label>
+          <select>
+            <option>Select project type</option>
+            <option>Residential home</option>
+            <option>Commercial building</option>
+            <option>Hotel / hospitality</option>
+            <option>Government / public</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group"><label>Your Location</label><input type="text" placeholder="City / Province"></div>
+        <div class="form-group"><label>Message / Requirements</label><textarea placeholder="Describe your project, room size, preferred designs..."></textarea></div>
+        <button class="btn-primary" style="width:100%;padding:16px;" onclick="submitForm()">Send Enquiry</button>
+        <button class="whatsapp-btn" onclick="openWhatsApp()">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Chat on WhatsApp
+        </button>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand">GypsoLux</div>
+      <p class="footer-desc">Premium ceiling and gypsum design specialists. Crafting beautiful spaces across the country since 2012.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li onclick="showPage('home')">Home</li>
+        <li onclick="showPage('gallery')">Gallery</li>
+        <li onclick="showPage('shop')">Shop</li>
+        <li onclick="showPage('delivery')">Delivery</li>
+        <li onclick="showPage('contact')">Contact</li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Products</h4>
+      <ul>
+        <li>Ceiling Roses</li>
+        <li>Cornices & Coving</li>
+        <li>Wall Panels</li>
+        <li>Decorative Beams</li>
+        <li>Custom Designs</li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li>+250 788 123 456</li>
+        <li>info@gypsolux.rw</li>
+        <li>Mon–Sat 8am–6pm</li>
+        <li>Kicukiro, Kigali</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 GypsoLux. All rights reserved.</span>
+    <span>Designed for excellence in gypsum craftsmanship</span>
+  </div>
+</footer>
+
+<!-- CART -->
+<div class="overlay" id="overlay" onclick="toggleCart()"></div>
+<div class="cart-modal" id="cartModal">
+  <div class="cart-header">
+    <h3>Your Cart</h3>
+    <button class="cart-close" onclick="toggleCart()">✕</button>
+  </div>
+  <div class="cart-items" id="cartItems"><p style="color:var(--muted);font-size:14px;text-align:center;padding:40px 0;">Your cart is empty</p></div>
+  <div class="cart-footer">
+    <div class="cart-total"><span>Total</span><span id="cartTotal">0 RWF</span></div>
+    <button class="btn-primary" style="width:100%;padding:16px;" onclick="checkout()">Proceed to Checkout</button>
+    <button class="whatsapp-btn" style="margin-top:10px;" onclick="cartViaWhatsApp()">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Order via WhatsApp
+    </button>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+
+    <div class="product-card">
+      <div class="product-img" style="position:relative;overflow:hidden;">
+        ${p.badge?`<div class="product-badge">${p.badge}</div>`:''}
+        <img src="${p.img}" alt="${p.name}" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.6s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'" onerror="this.style.display='none'">
+      </div>
+      <div class="product-info">
+        <div class="product-cat">${p.cat.charAt(0).toUpperCase()+p.cat.slice(1)}</div>
+        <div class="product-name">${p.name}</div>
+        <div class="product-desc">${p.desc}</div>
+        <div class="product-footer">
+          <div class="product-price">${p.price===0?'On request':(p.price.toLocaleString()+' <span>RWF</span>')}</div>
+          <button class="add-to-cart" onclick="addToCart($p.id)">${p.price===0?'Get Quote':'Add to Cart'}</button>
+        </div>
+      </div>
+    </div>
+ 
+    <div class="product-card">
+      <div style="height:220px;border-radius:8px 8px 0 0;overflow:hidden;">
+        <img src="${g.img}" alt="${g.name}" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.6s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'" onerror="this.parentElement.style.background='#1A1A17'">
+      </div>
+      <div class="product-info">
+        <div class="product-cat">${g.cat}</div>
+        <div class="product-name">${g.name}</div>
+        <div class="product-desc" style="color:var(--muted)">${g.desc}</div>
+        <button class="add-to-cart" style="width:100%;margin-top:8px;" onclick="showPage('contact')">Request Similar</button>
+      </div>
+    </div>
+  
+    <div class="cart-item">
+      <div class="cart-item-img" style="overflow:hidden;border-radius:4px;padding:0;">
+        <img src="${item.img}" alt="${item.name}" style="width:100%;height:100%;object-fit:cover;display:block;">
+      </div>
+      <div class="cart-item-info">
+        <div class="cart-item-name">${item.name}</div>
+        <div class="cart-item-price">${(item.price*item.qty).toLocaleString()} RWF × ${item.qty}</div>
+      </div>
+      <button class="cart-item-remove" onclick="removeFromCart($item.id)">✕</button>
+    </div>
+  
+</body>
+</html>
